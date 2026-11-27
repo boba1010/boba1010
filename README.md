@@ -29,5 +29,5 @@ I build end-to-end software across the entire .NET ecosystem—from fast, full-s
 
 ### 📊 GitHub Activity
 
-![boba1010's GitHub Stats](https://vercel.app)
-![Top Langs](https://vercel.app)
+![boba1010's GitHub Stats](https://github-readme-stats.vercel.app/api?username=boba1010&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=boba1010&layout=compact&theme=tokyonight&hide_border=true)
